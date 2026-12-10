@@ -1,0 +1,12 @@
+{
+  "title": "Universal models for discrete group duals",
+  "description": "<p>A quantum permutation group G &sub; S<sub>N</sub><sup>+</sup> has a universal matrix model, parametrizing the representations of C(G) in which each coordinate becomes a projection whose normalized trace is its Haar integral. We study this model when G is the dual of a discrete group &Gamma;. We show that the model exists, detects &Gamma;, or recovers its Haar trace, at some height, precisely when &Gamma; has a suitable finite quotient, has a faithful finite dimensional unitary representation, or is virtually abelian. For free products of finite abelian groups the model space is a product of flag manifolds. We then study when the model space is a homogeneous space whose invariant measure recovers the Haar trace, with complete answers for finite groups at most heights and for generalized dihedral groups, and a reduction to the finite-by-infinite-dihedral case. There we describe the components by means of a Clifford graph, and classify the homogeneous models when a component has nonzero Euler characteristic. For the 2 Klein subgroups of Z<sub>2</sub> &times; D<sub>&infin;</sub>, the model space at every height is connected and carries a stationary probability, but no compact group acts on it transitively. Python programs for the computations are included.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "Banica, Teodor", "affiliation": "CY Cergy Paris Université", "orcid": "0000-0003-4680-0364"},
+    {"name": "Claude"},
+    {"name": "Codex"}
+  ],
+  "keywords": ["quantum permutation group", "group dual", "matrix model", "inner faithfulness", "Haar trace", "flag manifold", "homogeneous space", "infinite dihedral group", "Euler characteristic"]
+}
