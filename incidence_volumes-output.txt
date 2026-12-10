@@ -1,0 +1,4 @@
+height 1: degree 4, real roots 0
+  primitive coefficients in ascending powers of t^2: [1, -3, 3]
+height 2: degree 16, real roots 0
+  primitive coefficients in ascending powers of t^2: [1, -12, 66, -220, 495, -756, 742, -420, 105]

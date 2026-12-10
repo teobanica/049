@@ -1,0 +1,5 @@
+D8 * C2: the exhibited balanced point in dimension 4 sends [z,c] to -I.
+E_1: regular trace recovered on all 8 elements in dimension 2.
+E_2: regular trace recovered on all 32 elements in dimension 4.
+E_3: regular trace recovered on all 128 elements in dimension 8.
+E_4: regular trace recovered on all 512 elements in dimension 16.

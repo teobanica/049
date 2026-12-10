@@ -1,0 +1,4 @@
+1. Z_2*Z_2 with the product Haar measure: int cos(k theta) for k = 1..8: ['0', '-1/3', '0', '-1/15', '0', '-1/35', '0', '-1/63']
+2. symmetric power spectra balanced for all n | d <= 24: True
+3. PSL_2(Z), d=6: S(A_1)^2 = -1: True  S(A_2)^3 = -1: True
+   reduced words of length <= 12: 441, with S(w) scalar: 0

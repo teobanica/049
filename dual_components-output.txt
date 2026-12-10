@@ -1,0 +1,17 @@
+dimension 1 distinct detected stabilizer profiles 1
+dimension 2 distinct detected stabilizer profiles 3
+dimension 3 distinct detected stabilizer profiles 5
+dimension 4 distinct detected stabilizer profiles 11
+dimension 5 distinct detected stabilizer profiles 17
+D8 height 1 {'components': 2, 'homogeneity': 'homogeneous', 'equal_component_average_is_Haar': True}
+D8 height 2 {'components': 3, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': True}
+D8 height 3 {'components': 4, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': True}
+D8 height 4 {'components': 5, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': True}
+A5 height 1 {'components': 2, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
+A5 height 2 {'components': 3, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
+A5 height 3 {'components': 4, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
+A5 height 4 {'components': 5, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
+S3 height 1 {'components': 2, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
+S3 height 2 {'components': 3, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
+S3 height 3 {'components': 4, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
+S3 height 4 {'components': 5, 'homogeneity': 'inhomogeneous', 'equal_component_average_is_Haar': False}
